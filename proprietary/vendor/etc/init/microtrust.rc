@@ -241,6 +241,9 @@ on fs
     start teei_daemon
     write /proc/bootprof "start teei_daemon end (on fs)"
 
+on property:vold.post_fs_data_done=1
+    setprop vendor.soter.teei.crypto.state unencrypted
+
 on property:vendor.crypto.fake_encrypt=1 && property:vold.post_fs_data_done=1
     setprop vendor.soter.teei.crypto.state unencrypted
 

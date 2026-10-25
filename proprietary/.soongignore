@@ -1,0 +1,2 @@
+# Ignore proprietary prebuilt binaries from Soong globbing
+*
