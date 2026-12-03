@@ -14,7 +14,12 @@ on boot
     chown system system /sys/devices/platform/soc/${sys.usb.controller}/mode
     chown system system /sys/devices/platform/extcon-usb/vbus_switch
     chown system system /sys/class/udc/${sys.usb.controller}/device/cmode
+    chmod 664 /sys/class/udc/${sys.usb.controller}/device/cmode
+    chown system system /sys/devices/platform/soc/mt_usb/musb-hdrc/cmode
+    chmod 664 /sys/devices/platform/soc/mt_usb/musb-hdrc/cmode
     chown system system /sys/class/udc/${sys.usb.controller}/device/mode
+    chown system system /sys/class/usb_role/mt_usb-role-switch/role
+    chmod 664 /sys/class/usb_role/mt_usb-role-switch/role
 
 service vendor.usb_default /vendor/bin/hw/android.hardware.usb-aidl-service.mediatek
     class hal

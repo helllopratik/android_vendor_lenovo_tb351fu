@@ -14,7 +14,6 @@ PRODUCT_PACKAGES += \
     NonFrameworkLbs \
     LFHTianjiaoTablet \
     SettingsIntelligence \
-    ZuiGameHelper \
     ATMWifiMeta \
     BatteryWarning \
     # DebugLoggerUI \

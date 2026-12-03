@@ -5,5 +5,7 @@ service frs /vendor/bin/frs
     group system
     disabled
 
-on property:sys.boot_completed=1
-    start frs
+# Disabled on TB351FU: kernel 6.12.23 does not expose /sys/kernel/thermal/frs_nl_id,
+# so starting frs only polls every 5s and logs missing-file errors.
+# on property:sys.boot_completed=1
+#     start frs

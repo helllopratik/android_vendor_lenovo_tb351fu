@@ -9,47 +9,32 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/odm/etc/vintf/manifest_dsds.xml:$(TARGET_COPY_OUT_VENDOR)/odm/etc/vintf/manifest_dsds.xml \
     vendor/lenovo/tb351fu/proprietary/vendor/odm/etc/vintf/manifest_qsqs.xml:$(TARGET_COPY_OUT_VENDOR)/odm/etc/vintf/manifest_qsqs.xml \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_vpp_rs_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vpp_rs_plugin.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.flash.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.flash.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudio_param_parser-vnd.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudio_param_parser-vnd.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.atms-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.atms-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_Video_1080_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_Video_1080_zoom2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libHEVCdec_sa.ca7.android.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libHEVCdec_sa.ca7.android.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.custom.ae.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.custom.ae.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libJpgEncPipe.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libJpgEncPipe.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaidepth_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaidepth_tuning.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudiotoolkit_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiotoolkit_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libforkexecwrap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libforkexecwrap.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_mtk_vdec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_mtk_vdec.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.iopipe.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.iopipe.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/liblpcnr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblpcnr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcrypto.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcrypto.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/arm.graphics-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/arm.graphics-V5-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.common@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.common@1.1.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpq_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpq_sec.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libladder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libladder.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libwpa_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwpa_client.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libeffectsconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libeffectsconfig.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/chremetrics-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/chremetrics-cpp.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamera.customawb.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamera.customawb.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtksysutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtksysutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpower_timer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpower_timer.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.awb.core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.awb.core.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_hidl@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libbluetooth_audio_session_aidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_audio_session_aidl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libwifi-hal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifi-hal.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libsysutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsysutils.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_sysutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_sysutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_HDR_Preview_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_HDR_Preview_zoom2.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.log.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.log.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libwifinvramdata.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifinvramdata.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib_android_keymaster_keymint_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_android_keymaster_keymint_utils.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_modulefactory_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_modulefactory_utils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.dmc-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.dmc-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_Scene_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_Scene_Preview.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/sc820cs_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/sc820cs_mipi_raw_tuning.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libprocessgroup.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprocessgroup.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.gyro.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.gyro.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libswtcc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libswtcc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.composer3-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.composer3-V2-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmnetlink_v104.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmnetlink_v104.so \
@@ -58,52 +43,38 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpuresoftkeymasterdevice.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpuresoftkeymasterdevice.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvpu.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvpu.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.messaging-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.messaging-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_diputils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_diputils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.power@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.neuropilot.neuronservice-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.neuropilot.neuronservice-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/s5k4h7yx2st_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/s5k4h7yx2st_mipi_raw_tuning.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam.atmseventmgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam.atmseventmgr.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamera.customae.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamera.customae.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_Video_1080_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_Video_1080_zoom1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.bufferqueue@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.bufferqueue@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbinder.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820csmipiraw_Factory.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820csmipiraw_Factory.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libkmsetkey.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkmsetkey.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.soundtrigger3-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.soundtrigger3-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.hal3a.v3.nvram.50.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.hal3a.v3.nvram.50.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libstagefright_bufferpool@2.0.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_bufferpool@2.0.1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_dd.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_dd.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.device@3.3.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.3.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.gma.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.gma.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.audio.core-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.core-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkmipc-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkmipc-ril.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.lenovo.hardware.display-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.lenovo.hardware.display-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcarrierconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcarrierconfig.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_P1_YUV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_P1_YUV.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libhevce_sb.ca7.android.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhevce_sb.ca7.android.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcvsd_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcvsd_mtk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libremosaic_wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libremosaic_wrapper.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libdip_postproc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdip_postproc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.media@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libc++.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libc++.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.af.assist.utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.af.assist.utils.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.sensors.color.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.sensors.color.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvcodecdrv_header_stub.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvcodecdrv_header_stub.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.radio@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio@1.1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libprotobuf-cpp-lite-21.12.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf-cpp-lite-21.12.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_vpp_ft_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vpp_ft_plugin.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.security@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.security@1.0.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.isptuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.isptuning.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820csmipiraw_3rd_party_720.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820csmipiraw_3rd_party_720.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.media.audio.eraser.types-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.media.audio.eraser.types-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaiawb_moon.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaiawb_moon.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.common@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.common@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.provider-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.provider-V3-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_device3_hal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_device3_hal.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaconfig_storage_read_api_cc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaconfig_storage_read_api_cc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mms-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mms-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcameracustom.camera_exif.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcameracustom.camera_exif.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaal_key.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaal_key.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_vpp_fa_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vpp_fa_plugin.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libblisrc32_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libblisrc32_vendor.so \
@@ -111,95 +82,62 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libdapparamstorage.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdapparamstorage.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtknetutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtknetutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.gnss-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.gnss-V5-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yx2stmipiraw_HDR_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yx2stmipiraw_HDR_Capture.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820csmipiraw_HDR_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820csmipiraw_HDR_Capture.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/s5k4h7yx_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/s5k4h7yx_mipi_raw_tuning.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.afhal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.afhal.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_HDR_Capture_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_HDR_Capture_zoom2.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libfeatureiodrv_mem.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeatureiodrv_mem.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_Scene_Capture_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_Scene_Capture_zoom1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_HDR_Preview_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_HDR_Preview_zoom2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libruy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libruy.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libSonyIMX386PdafLibraryWrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSonyIMX386PdafLibraryWrapper.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_Video_1080_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_Video_1080_zoom2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcompiler_rt.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcompiler_rt.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.metadata-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.metadata-V3-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam.featurepipe.streaming.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam.featurepipe.streaming.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpqhdrmetaparser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpqhdrmetaparser.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkpower@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkpower@1.2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libh264dec_customize.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libh264dec_customize.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libapu_mdw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libapu_mdw.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.sensors-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors-V2-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaibc_tuning_p2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaibc_tuning_p2.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.halisp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.halisp.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib_power_applist.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_power_applist.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_metastore.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_metastore.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.lsc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.lsc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvcodec_oal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvcodec_oal.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/librcs_volte_core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librcs_volte_core.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libgwsdv2-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgwsdv2-ril.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libstagefright_bufferqueue_helper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_bufferqueue_helper.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_Factory.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_Factory.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.sensors-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors-V3-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_imgbuf.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_imgbuf.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820csmipiraw_HDR_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820csmipiraw_HDR_Preview.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_metadata.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmedia_helper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmedia_helper.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.boot@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot@1.0.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_pipelinemodel.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_pipelinemodel.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libsilkybrightnesscore.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsilkybrightnesscore.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libifcutils_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libifcutils_mtk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_synchelper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_synchelper.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libMcClient.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libMcClient.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libasn1c_mdmi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libasn1c_mdmi.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_calibration_provider.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_calibration_provider.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmemunreachable.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmemunreachable.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820csmipiraw_P1_YUV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820csmipiraw_P1_YUV.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcap.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libtextclassifier_hash.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtextclassifier_hash.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.em-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.em-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmmlpqImpl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmmlpqImpl.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_ulog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_ulog.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.nvram-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.nvram-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib_iir.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_iir.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam.debugwrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam.debugwrapper.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libsimmelock.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsimmelock.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcmdl_ndk.mtk.vndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcmdl_ndk.mtk.vndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmsbc_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmsbc_mtk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libfft_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfft_vendor.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_fwkutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_fwkutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libh264dec_sa.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libh264dec_sa.ca7.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.ispfeature.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.ispfeature.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkconfig.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_hh.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_hh.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.pdtblgen.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.pdtblgen.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.media.c2@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.c2@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_Video_1080_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_Video_1080_zoom1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libdlbpreg.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdlbpreg.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libkeymint.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymint.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.media.soundtrigger.types-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.media.soundtrigger.types-V3-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/arm.mali.platform-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/arm.mali.platform-V2-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libtrusty.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtrusty.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_modulefactory_drv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_modulefactory_drv.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.allocator@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.allocator@2.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.sim-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.sim-V2-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/s5k4h7yx2st_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/s5k4h7yx2st_mipi_raw_IdxMgr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.radio@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio@1.0.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libfeature.face.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeature.face.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.audio.effect-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.effect-V3-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.fsc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.fsc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.light-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.light-V2-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtklight-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtklight-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkperf_client_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkperf_client_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.sensors@2.0-ScopedWakelock.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors@2.0-ScopedWakelock.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.frameworks.stats-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V2-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.ae.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.ae.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.warp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.warp.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libhardware.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhardware.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtk_drvb.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtk_drvb.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamdrv_tuning_mgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamdrv_tuning_mgr.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_3rdparty.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_3rdparty.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudiocomponentenginec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiocomponentenginec.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.power@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power@1.2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtknetcap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtknetcap.so \
@@ -211,45 +149,30 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_Video_Capture_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_Video_Capture_zoom2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.atci-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.atci-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.boot@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot@1.1.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.rotate.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.rotate.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.soundtrigger3-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.soundtrigger3-V3-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaiawb_sun.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaiawb_sun.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_pipelinemodel_adapter.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_pipelinemodel_adapter.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libalsautilsv2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libalsautilsv2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_3rd_party.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_3rd_party.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.bluetooth.audio@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio@2.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_vaca_hh.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_vaca_hh.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.hal3a.v3.ae.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.hal3a.v3.ae.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libhidlbase.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhidlbase.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libgwsd-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgwsd-ril.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_pipelinepolicy_factory.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_pipelinepolicy_factory.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudiocompensationfilter_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiocompensationfilter_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libext2_blkid.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libext2_blkid.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.hal3a.v3.dng.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.hal3a.v3.dng.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.sensors@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors@2.1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/liblzma.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblzma.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpower.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpower.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libbluetooth_audio_session.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_audio_session.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libneuron_adapter_mgvi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libneuron_adapter_mgvi.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_vpp_AISR_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vpp_AISR_plugin.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.framework.mtksf_ext-V7-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.framework.mtksf_ext-V7-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.lce.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.lce.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libhardware_legacy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhardware_legacy.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.clientapi-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.clientapi-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_imem.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_imem.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.composer3-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.composer3-V3-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libneuron_runtime.7.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libneuron_runtime.7.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.hal3a.v3.lsctbl.50.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.hal3a.v3.lsctbl.50.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mmagent@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mmagent@1.0.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.ae.core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.ae.core.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_pipelinemodel_capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_pipelinemodel_capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudiopolicyconfigxml_mtk_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiopolicyconfigxml_mtk_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libdrm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdrm.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vpp_hdrmeta_handler_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vpp_hdrmeta_handler_plugin.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libsdrparser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsdrparser.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamera.customflk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamera.customflk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.health-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.health-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_device3_hidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_device3_hidl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.radio.ims-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.ims-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkpower@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkpower@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.drm.common-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.drm.common-V1-ndk.so \
@@ -270,44 +193,31 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yx2stmipiraw_3rd_party_1080.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yx2stmipiraw_3rd_party_1080.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libgralloctypes.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgralloctypes.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.rcs-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.rcs-V2-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcameracustom.eis.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcameracustom.eis.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/AVCSecureVdecCA.so:$(TARGET_COPY_OUT_VENDOR)/lib64/AVCSecureVdecCA.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/APUWareApusysAidlServer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/APUWareApusysAidlServer.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/sc820cs2st_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/sc820cs2st_mipi_raw_IdxMgr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpng.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpng.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam.eventcallback.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam.eventcallback.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libfeature_rss.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeature_rss.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcameracustom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcameracustom.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudiocompensationfilterc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiocompensationfilterc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.netdagent@1.0.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaal_cust_func.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaal_cust_func.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcsalgo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcsalgo.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libnvram_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnvram_sec.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_vpp_qt_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vpp_qt_plugin.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libccci_util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libccci_util.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaiawb_p1ggm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaiawb_p1ggm.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libgpud.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgpud.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.apuware.apusys-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.apuware.apusys-V5-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.provider@2.4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.provider@2.4.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mdmonitor@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mdmonitor@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libutils.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcameracustom.plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcameracustom.plugin.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaaa_ltmx.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaaa_ltmx.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820csmipiraw_Scene_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820csmipiraw_Scene_Capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.common@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.common@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.common-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.common-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamdrv_isp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamdrv_isp.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_3rd_party_720.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_3rd_party_720.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.atci-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.atci-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libion_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libion_mtk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.lenovo.hardware.battery-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.lenovo.hardware.battery-V5-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libminijail.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libminijail.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/liboemcrypto.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liboemcrypto.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_Scene_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_Scene_Capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libclang_rt.ubsan_standalone-aarch64-android.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libclang_rt.ubsan_standalone-aarch64-android.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.bluetooth.audio-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio-V4-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.composer_ext-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.composer_ext-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamera.customaf.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamera.customaf.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libhidlmemory.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhidlmemory.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libudf.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libudf.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libui.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libui.so \
@@ -315,70 +225,47 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.lenovo.hardware.keyboard-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.lenovo.hardware.keyboard-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libnvram.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnvram.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.platform.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.platform.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.halisp.common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.halisp.common.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libratconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libratconfig.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.media.bufferpool@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.bufferpool@2.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.device-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device-V3-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libfeature_3dnr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeature_3dnr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libstagefright_aidl_bufferpool2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_aidl_bufferpool2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.lenovo.hardware.hyperschedule-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.lenovo.hardware.hyperschedule-V2-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.af.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.af.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_vpp_mi_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vpp_mi_plugin.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_pipelinemodel_session.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_pipelinemodel_session.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/VP9SecureVdecCA.so:$(TARGET_COPY_OUT_VENDOR)/lib64/VP9SecureVdecCA.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam.featurepipe.capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam.featurepipe.capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yx2stmipiraw_3rd_party_full.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yx2stmipiraw_3rd_party_full.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820csmipiraw_3rd_party.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820csmipiraw_3rd_party.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libSonyIMX230PdafLibrary.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSonyIMX230PdafLibrary.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvia-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvia-ril.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudioprimarydevicehalifclient.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudioprimarydevicehalifclient.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_HDR_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_HDR_Capture.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_hwnode.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_hwnode.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.audio@6.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.audio@6.1.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_grallocutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_grallocutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_Factory.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_Factory.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.3dnr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.3dnr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libnbaio_mono.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnbaio_mono.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_ITS.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_ITS.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libprocinfo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprocinfo.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_modulefactory_custom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_modulefactory_custom.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.radio.modem-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.modem-V4-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libgpu_aux.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgpu_aux.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.neuropilot.agent@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.neuropilot.agent@1.1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaimemc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaimemc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.dch-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.dch-V2-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libnpagent.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnpagent.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.hal3a.log.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.hal3a.log.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_P1_YUV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_P1_YUV.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_pipelinemodel_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_pipelinemodel_utils.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_debugutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_debugutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.lenovo.hardware.usb-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.lenovo.hardware.usb-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_trip_hh.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_trip_hh.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvp8dec_sa.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvp8dec_sa.ca7.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.apmonitor-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.apmonitor-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libext2fs.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libext2fs.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.audio.core.sounddose-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.core.sounddose-V3-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam.featurepipe.depthmap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam.featurepipe.depthmap.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libwifitest.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifitest.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libsimlock.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsimlock.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam.logicalmodule.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam.logicalmodule.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_hal_aidl_provider.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_hal_aidl_provider.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libfeature.stereo.provider.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeature.stereo.provider.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.device@3.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libjpeg-alpha-oal_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libjpeg-alpha-oal_vendor.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.lmv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.lmv.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_hal_aidl_common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_hal_aidl_common.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_Video_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_Video_Capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.lenovo.hardware.touchscreen-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.lenovo.hardware.touchscreen-V2-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpqconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpqconfig.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_pipelinepolicy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_pipelinepolicy.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/APUWareUtilsAidlServer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/APUWareUtilsAidlServer.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/HEVCSecureVdecCA.so:$(TARGET_COPY_OUT_VENDOR)/lib64/HEVCSecureVdecCA.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudiofmtconv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiofmtconv.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.contexthub-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.contexthub-V4-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.system.suspend@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.system.suspend@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_vaca_ha.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_vaca_ha.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_device3_app.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_device3_app.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpqxmlflagparser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpqxmlflagparser.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libnxp_extamp_intf.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnxp_extamp_intf.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hidl.safe_union@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.safe_union@1.0.so \
@@ -386,43 +273,34 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudiocustparam_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiocustparam_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.radio.sap-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.sap-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libfeature_lmv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeature_lmv.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libstereoinfoaccessor_vsdof.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstereoinfoaccessor_vsdof.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaal_cust.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaal_cust.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libimageio_plat_pipe.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libimageio_plat_pipe.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libapusys.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libapusys.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.usb.gadget-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.usb.gadget-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.bluetooth-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudio_aidl_conversion_common_ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudio_aidl_conversion_common_ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.graphics-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.graphics-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libSonyIMX519PdafLibraryWrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSonyIMX519PdafLibraryWrapper.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libwifi-system-iface.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifi-system-iface.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.mapper@3.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.mapper@3.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820csmipiraw_Video_obj.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820csmipiraw_Video_obj.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_Scene_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_Scene_Capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.security.rkp-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.rkp-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmvpu_wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmvpu_wrapper.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.wifi-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkgpuserv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkgpuserv.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820csmipiraw_Video_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820csmipiraw_Video_Capture.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.ccudrv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.ccudrv.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkproperty.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkproperty.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkhardware_legacy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkhardware_legacy.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.media.c2@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.c2@1.1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_vaca_dd.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_vaca_dd.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_HDR_Preview_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_HDR_Preview_zoom1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.mwi-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.mwi-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yx2stmipiraw_Scene_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yx2stmipiraw_Scene_Preview.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libhfmanagerwrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhfmanagerwrapper.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_trip_nn.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_trip_nn.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpkm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpkm.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_soft_ac4dec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_soft_ac4dec.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaurisysdemo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaurisysdemo.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/sc820cs_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/sc820cs_mipi_raw_IdxMgr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.se-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.se-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.wifi.supplicant-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi.supplicant-V4-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.gpuserv-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.gpuserv-V2-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvpudv3a_vcodec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvpudv3a_vcodec.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yx2stmipiraw_3rd_party_720.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yx2stmipiraw_3rd_party_720.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.renderscript@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.renderscript@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_HDR_Capture_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_HDR_Capture_zoom1.so \
@@ -430,27 +308,18 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libtflite_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtflite_mtk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.audio.common@5.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@5.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libAVCSecureVencCA.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libAVCSecureVencCA.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_HDR_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_HDR_Preview.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkrillog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkrillog.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_Scene_Preview_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_Scene_Preview_zoom2.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_pipelinepolicy-security.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_pipelinepolicy-security.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yx2stmipiraw_Scene_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yx2stmipiraw_Scene_Capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libformatter.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libformatter.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.radio.messaging-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.messaging-V4-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libext2_e2p.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libext2_e2p.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudioaidlcommon.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudioaidlcommon.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.hal3a.cctsvr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.hal3a.cctsvr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudiodcrflt_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiodcrflt_vendor.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_featurepolicy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_featurepolicy.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/liburee_meta_drmkeyinstall.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liburee_meta_drmkeyinstall.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libOpenCL.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libOpenCL.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamera.custom.pd_buf_mgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamera.custom.pd_buf_mgr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820csmipiraw_ITS.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820csmipiraw_ITS.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.device@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@1.0.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtk_mali_user.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtk_mali_user.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libril.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_devicesessionpolicy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_devicesessionpolicy.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_3rdparty.mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_3rdparty.mtk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.radio.data-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.data-V4-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libMtkSpeechEnh.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libMtkSpeechEnh.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libhwm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhwm.so \
@@ -459,37 +328,26 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpowerhal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpowerhal.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.bluetooth.ranging-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.ranging-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libsparse.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsparse.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libfeature_eis.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeature_eis.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_vaca_nn.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_vaca_nn.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libnputils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnputils.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpqparamparser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpqparamparser.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.eis.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.eis.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaiste.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaiste.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpcap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpcap.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.hal3a.v3.ai3a.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.hal3a.v3.ai3a.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudioloudc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudioloudc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.media.c2@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.c2@1.2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libspeexresampler.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libspeexresampler.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkspparser_swb.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkspparser_swb.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.light@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.light@2.0.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yx2stmipiraw_HDR_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yx2stmipiraw_HDR_Preview.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libawinic_mtk_aurisys.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libawinic_mtk_aurisys.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libext2_quota.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libext2_quota.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.allocator@4.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.allocator@4.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libconnfem.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libconnfem.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libgralloc_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgralloc_metadata.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.flicker.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.flicker.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_aa.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_aa.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_owe.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_owe.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_3rdparty.customer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_3rdparty.customer.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.audio.common-util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common-util.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.device@3.5.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.5.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.bluetooth.audio-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio-V5-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mdmonitor-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mdmonitor-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_scenariorecorder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_scenariorecorder.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libfeature.vsdof.hal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeature.vsdof.hal.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.bluetooth.audio@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio@2.1.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libneuron_runtime.6.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libneuron_runtime.6.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_hal_common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hal_common.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.media.audio.common.types-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.media.audio.common.types-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.allocator@3.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.allocator@3.0.so \
@@ -497,7 +355,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudiosmartpamtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiosmartpamtk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libtinyxml2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtinyxml2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libheichal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libheichal.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_pipeline.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_pipeline.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820csmipiraw_3rd_party_1080.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820csmipiraw_3rd_party_1080.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpqtuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpqtuning.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libarmnn.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libarmnn.so \
@@ -505,35 +362,26 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_ITS.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_ITS.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libsensorndkbridge.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsensorndkbridge.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libjpeg-alpha_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libjpeg-alpha_vendor.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_mfb.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_mfb.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_hidl@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl@1.2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.audio.effect-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.effect-V2-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.power@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.power@1.1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmeminfo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmeminfo.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.smartratswitch-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.smartratswitch-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/sc820cs2st_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/sc820cs2st_mipi_raw_tuning.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_HDR_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_HDR_Preview.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaedv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaedv.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.hal3a.v3.resultpool.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.hal3a.v3.resultpool.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.isphal-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.isphal-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.sensors@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors@2.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libremosaiclib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libremosaiclib.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libged.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libged.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtk-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtk-ril.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libarm_egl_properties_sysprop.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libarm_egl_properties_sysprop.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_Video_1080.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_Video_1080.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libnpagent_server.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnpagent_server.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libexpat.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libexpat.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.mapper@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.mapper@2.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_Scene_Preview_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_Scene_Preview_zoom1.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820csmipiraw_Scene_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820csmipiraw_Scene_Preview.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.gnss.batching-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.gnss.batching-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libext2_misc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libext2_misc.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_pipeline_fbm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_pipeline_fbm.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libxml2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libxml2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libkeystore-engine-wifi-hidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeystore-engine-wifi-hidl.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.hal3a.v3.lscMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.hal3a.v3.lscMgr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.halsensor.hwintegration_mt6789.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.halsensor.hwintegration_mt6789.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcmdl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcmdl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libicd_decoder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libicd_decoder.so \
@@ -543,17 +391,13 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.sensors@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libbwc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbwc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.halisp.buf.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.halisp.buf.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hidl.memory@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.memory@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libtinyalsav2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtinyalsav2.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.alsflicker.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.alsflicker.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.nr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.nr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.audio.effect@6.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.effect@6.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libthha.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libthha.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.radio.sim-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.sim-V4-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvp9dec_sa.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvp9dec_sa.ca7.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_prerelease.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_prerelease.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcameracustom.camera.3a.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcameracustom.camera.3a.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_HDR_Capture_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_HDR_Capture_zoom1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libext2_com_err.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libext2_com_err.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.radio.voice-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.voice-V4-ndk.so \
@@ -565,23 +409,18 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libssl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libssl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.bufferqueue@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.bufferqueue@2.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libflatbuffers-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libflatbuffers-cpp.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_fdvt.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_fdvt.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.audio-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.audio-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.seninfn3d.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.seninfn3d.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmmagent.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmmagent.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_Video_Capture_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_Video_Capture_zoom1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaaa_flickerutil.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaaa_flickerutil.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.network-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.network-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.frhandler@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.frhandler@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libstagefright_foundation.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_foundation.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_hal_aidl_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_hal_aidl_utils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.neuropilot.agent@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.neuropilot.agent@1.2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libRSCpuRef.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libRSCpuRef.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.lenovo.hardware.performance-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.lenovo.hardware.performance-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvpu5.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvpu5.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.n3d3a.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.n3d3a.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.lenovo.hardware.factory-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.lenovo.hardware.factory-V2-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_tuning_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_tuning_utils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.common.fmq-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.common.fmq-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hidl.token@1.0-utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.token@1.0-utils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk.so \
@@ -592,7 +431,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.audio@6.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio@6.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_hidl@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl@1.1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libdecrypt.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdecrypt.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libdpframework.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdpframework.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yx2stmipiraw_Video_obj.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yx2stmipiraw_Video_obj.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libhidparser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhidparser.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_Scene_Capture_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_Scene_Capture_zoom2.so \
@@ -603,7 +441,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libkeymaster_messages.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymaster_messages.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libtranslator_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtranslator_utils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mmagent@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mmagent@1.1.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yx2stmipiraw_Video_1080.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yx2stmipiraw_Video_1080.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.power@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.power@2.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libjpeg.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libjpeg.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libminiui.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libminiui.so \
@@ -615,34 +452,21 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.common-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.common-V5-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.postproc-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.postproc-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.dolby.hardware.dms@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.dolby.hardware.dms@2.0.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libgpudataproducer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgpudataproducer.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libfile_op.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfile_op.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.hal3a.v3.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.hal3a.v3.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkpower_applist-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkpower_applist-V3-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_hwutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_hwutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libbluetoothem_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetoothem_mtk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaaa_ltm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaaa_ltm.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libdmabufheap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdmabufheap.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_mtk_c2store.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_mtk_c2store.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.vsf.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.vsf.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaibc_tuning_p3.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaibc_tuning_p3.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_featureutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_featureutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_nn.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_nn.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpq_cust_base.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpq_cust_base.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.system.suspend-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.system.suspend-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yx2stmipiraw_3rd_party.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yx2stmipiraw_3rd_party.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaal_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaal_sec.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_Scene_Preview_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_Scene_Preview_zoom1.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_pipelinemodel_isp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_pipelinemodel_isp.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_soft_ddpdec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_soft_ddpdec.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcppbor_external.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcppbor_external.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.media.soundtrigger.types-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.media.soundtrigger.types-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libbinderdebug.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbinderdebug.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaibc_tuning_p4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaibc_tuning_p4.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libSonyIMX338PdafLibraryWrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSonyIMX338PdafLibraryWrapper.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libscltm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libscltm.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_Scene_Capture_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_Scene_Capture_zoom1.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_pipelinemodel_zsl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_pipelinemodel_zsl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvgoservice.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvgoservice.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/librilutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librilutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.boot-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot-V1-ndk.so \
@@ -652,23 +476,17 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_Video_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_Video_Capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_mtk_venc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_mtk_venc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820csmipiraw_3rd_party_full.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820csmipiraw_3rd_party_full.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.ccuif.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.ccuif.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.vhdr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.vhdr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.common-V6-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.common-V6-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.hal3a.v3.awb.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.hal3a.v3.awb.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.sensors.flicker.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.sensors.flicker.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libbase.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbase.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.security.sharedsecret-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.sharedsecret-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libgralloc_extra.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgralloc_extra.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libtranslator_mdmi_v2.8.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtranslator_mdmi_v2.8.2.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_device3_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_device3_utils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libteei_daemon_vfs.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libteei_daemon_vfs.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libsysenv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsysenv.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libtranslator_mapi_v3.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtranslator_mapi_v3.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.audio.common@6.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@6.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.media.bufferpool2-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.bufferpool2-V2-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libacdk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libacdk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_fsr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_fsr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libsqlite.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsqlite.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtktinyxml.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtktinyxml.so \
@@ -678,70 +496,46 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.mapper@4.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.mapper@4.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libtinycompress.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtinycompress.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.ntn-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.ntn-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_exif.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_exif.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.power-V6-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power-V6-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmnl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmnl.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820csmipiraw_Video_1080.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820csmipiraw_Video_1080.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.audio.common@6.0-util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@6.0-util.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libarm_gralloc_properties_sysprop.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libarm_gralloc_properties_sysprop.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libneuron_runtime.8.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libneuron_runtime.8.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_mapping_mgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_mapping_mgr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpqframework.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpqframework.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_vaca_aa.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_vaca_aa.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.common-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.common-V2-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.dolby.dms-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.dolby.dms-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.ccap@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.ccap@1.0.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.chdr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.chdr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.health-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.health-V4-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.af.core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.af.core.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudiocomponentengine_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiocomponentengine_vendor.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_hal_aidl_device.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_hal_aidl_device.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.common@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.common@1.2.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_pipelinepolicy-smvr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_pipelinepolicy-smvr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.netdagent-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.netdagent-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmipc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmipc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libasn1c_core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libasn1c_core.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/s5k4h7yx_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/s5k4h7yx_mipi_raw_IdxMgr.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.af.assist.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.af.assist.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_Scene_Capture_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_Scene_Capture_zoom2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.data-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.data-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hidl.token@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.token@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libfgauge_gm30.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfgauge_gm30.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libMtkSpeechEnh_swb.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libMtkSpeechEnh_swb.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_HDR_Capture_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_HDR_Capture_zoom2.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_device3_hidlutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_device3_hidlutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.utility.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.utility.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libnl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_trip_dd.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_trip_dd.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_Video_Capture_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_Video_Capture_zoom1.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libimageio_plat_drv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libimageio_plat_drv.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.dce.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.dce.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libfeature_fsc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeature_fsc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yx2stmipiraw_ITS.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yx2stmipiraw_ITS.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpqcustutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpqcustutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_3rd_party_720.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_3rd_party_720.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/librilfusion.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librilfusion.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_trip_ha.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_trip_ha.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libbluetooth_audio_session_mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_audio_session_mediatek.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcameracustom.camera.sensors.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcameracustom.camera.sensors.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_3rd_party_1080.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_3rd_party_1080.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libneuron_runtime.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libneuron_runtime.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libbluetooth_relayer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_relayer.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libperfctl_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libperfctl_vendor.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.tuning.cache.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.tuning.cache.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.wifi.common-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi.common-V2-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libneuron_graph_delegate.mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libneuron_graph_delegate.mtk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcameracustom.camera.isp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcameracustom.camera.isp.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/server_configurable_flags.so:$(TARGET_COPY_OUT_VENDOR)/lib64/server_configurable_flags.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaiselector.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaiselector.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.device@3.4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.4.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libdlbdsservice.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdlbdsservice.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_Scene_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_Scene_Preview.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkpower@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkpower@1.1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.cap-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.cap-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_calibration_convertor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_calibration_convertor.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaibc_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaibc_tuning.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.hal3a.v3.fsmgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.hal3a.v3.fsmgr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_trip_aa.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_trip_aa.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libh264dec_sd.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libh264dec_sd.ca7.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libgwsdv3-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgwsdv3-ril.so \
@@ -754,7 +548,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/chre_atoms_log.so:$(TARGET_COPY_OUT_VENDOR)/lib64/chre_atoms_log.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libprotobuf-cpp-full-21.12.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf-cpp-full-21.12.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libstorage_otp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstorage_otp.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libeffecthal.base.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libeffecthal.base.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.neuropilot.agent@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.neuropilot.agent@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libsfplugin_ccodec_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsfplugin_ccodec_utils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcurl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcurl.so \
@@ -762,7 +555,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.lbs-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.lbs-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libSQLiteModule_VER_ALL.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSQLiteModule_VER_ALL.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_aidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_aidl.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.n3d.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.n3d.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.apmonitor@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.apmonitor@2.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.power@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power@1.1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.light-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.light-V1-ndk.so \
@@ -772,31 +564,22 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libbluetooth_mtk_pure.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_mtk_pure.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmediautils_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmediautils_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpixelflinger.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpixelflinger.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libdip_drv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdip_drv.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvcodecdrv_v3a.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvcodecdrv_v3a.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcomposer_ext.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcomposer_ext.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.fdft.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.fdft.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libalsautils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libalsautils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libkeymaster_portable.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymaster_portable.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.provider@2.5.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.provider@2.5.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.neuropilot.agent-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.neuropilot.agent-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libbluetooth_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_mtk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libviamipc-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libviamipc-ril.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libSonyIMX230PdafLibraryWrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSonyIMX230PdafLibraryWrapper.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.voice-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.voice-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.hal3a.v3.platform.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.hal3a.v3.platform.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.gatekeeper-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.gatekeeper-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libbt-vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbt-vendor.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.utils.sensorprovider.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.utils.sensorprovider.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_3rd_party.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_3rd_party.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libhdrvideo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhdrvideo.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcameracustom.lens.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcameracustom.lens.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_pipelinepolicy-aov.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_pipelinepolicy-aov.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.audio.common-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common-V4-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.drm-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.drm-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.audio.common-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.lbs@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.lbs@1.0.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmml.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmml.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libh264dec_se.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libh264dec_se.ca7.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libreference-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libreference-ril.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkrilutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkrilutils.so \
@@ -804,31 +587,18 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkshifter_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkshifter_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.bgservice-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.bgservice-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcustom_nvram.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcustom_nvram.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_3rdparty.core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_3rdparty.core.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libsoft_attestation_cert.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsoft_attestation_cert.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.graphics.allocator-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.allocator-V2-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libjsoncpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libjsoncpp.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.system.keystore2-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.system.keystore2-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_modulehelper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_modulehelper.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libimageio.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libimageio.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libdmshal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdmshal.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvcodec_utility_v3a.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvcodec_utility_v3a.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmsnr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmsnr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_vndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_Video_1080.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_Video_1080.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libSonyIMX338PdafLibrary.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSonyIMX338PdafLibrary.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libarm_mali_config_sysprops.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libarm_mali_config_sysprops.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libavservices_minijail.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libavservices_minijail.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_streamutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_streamutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.usb-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.usb-V3-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_modulefactory_aaa.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_modulefactory_aaa.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libSonyIMX519PdafLibrary.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSonyIMX519PdafLibrary.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.radio.config-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.config-V4-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libDR.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libDR.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mmlpq-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mmlpq-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libimgsensorca.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libimgsensorca.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.frameworks.stats-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/lib3a.ae.stat.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.ae.stat.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mmagent-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mmagent-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcppbor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcppbor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.lenovo.hardware.misc-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.lenovo.hardware.misc-V1-ndk.so \
@@ -836,33 +606,26 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libaudioutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudioutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libispcameraca.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libispcameraca.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkspparser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkspparser.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_stdutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_stdutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkpower-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkpower-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libimagebuffer_wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libimagebuffer_wrapper.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libspeech_enh_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libspeech_enh_lib.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.halsensor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.halsensor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libwpfa.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwpfa.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mmlpq-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mmlpq-V4-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_vpp_roi_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vpp_roi_plugin.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam_rsc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_rsc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libhidltransport.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhidltransport.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.assist-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.assist-V4-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libpqxmlparser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpqxmlparser.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yx2stmipiraw_P1_YUV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yx2stmipiraw_P1_YUV.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libwifical.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifical.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yx2stmipiraw_Factory.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yx2stmipiraw_Factory.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamdrv_twin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamdrv_twin.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libvow_ap_test_ha.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvow_ap_test_ha.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libRS_internal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libRS_internal.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yx2stmipiraw_Video_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yx2stmipiraw_Video_Capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.device@3.6.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.6.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcamalgo.platform2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.platform2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.camera.provider@2.6.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.provider@2.6.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.gnss-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.gnss-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libexif.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libexif.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libbessound_hd_mtk_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbessound_hd_mtk_vendor.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcam.feature_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.feature_utils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libutilscallstack.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libutilscallstack.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_HDR_Preview_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_HDR_Preview_zoom1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_sc820cs2stmipiraw_Scene_Preview_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_sc820cs2stmipiraw_Scene_Preview_zoom2.so \
@@ -870,7 +633,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libapmonitor_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libapmonitor_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtk-fusion-ril-prop-vsim.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtk-fusion-ril-prop-vsim.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcodec2_store_dolby.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_store_dolby.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libcameracustom.flashlight.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcameracustom.flashlight.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.media.omx@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.omx@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.common-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.common-V2-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/vendor.mediatek.hardware.apuware.utils-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.apuware.utils-V1-ndk.so \
@@ -879,12 +641,9 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libtrm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtrm.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libunwindstack.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libunwindstack.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libbluetooth_audio_session_aidl_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_audio_session_aidl_mtk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libSonyIMX386PdafLibrary.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSonyIMX386PdafLibrary.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hidl.memory.token@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.memory.token@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libhwbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhwbinder.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libmtkcam.featurepipe.vsdof_util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam.featurepipe.vsdof_util.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_3rd_party_1080.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_3rd_party_1080.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/libCamera_s5k4h7yxmipiraw_HDR_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5k4h7yxmipiraw_HDR_Capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.frameworks.sensorservice-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.sensorservice-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio-impl-mediatek.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/soundfx/libbundlewrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libbundlewrapper.so \
@@ -928,7 +687,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/mediacas/libclearkeycasplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mediacas/libclearkeycasplugin.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/mediadrm/libmockdrmcryptoplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mediadrm/libmockdrmcryptoplugin.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/mediadrm/libdrmclearkeyplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mediadrm/libdrmclearkeyplugin.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/egl/libGLES_mali.so:$(TARGET_COPY_OUT_VENDOR)/lib64/egl/libGLES_mali.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/egl/libMEOW_data.so:$(TARGET_COPY_OUT_VENDOR)/lib64/egl/libMEOW_data.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/egl/libMEOW_qt.so:$(TARGET_COPY_OUT_VENDOR)/lib64/egl/libMEOW_qt.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/egl/libGLES_meow.so:$(TARGET_COPY_OUT_VENDOR)/lib64/egl/libGLES_meow.so \
@@ -1176,13 +934,9 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/mt6789/libSonyIMX386PdafLibrary.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6789/libSonyIMX386PdafLibrary.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/mt6789/libmtkcam.featurepipe.vsdof_util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6789/libmtkcam.featurepipe.vsdof_util.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/mt6789/libCamera_s5k4h7yxmipiraw_HDR_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6789/libCamera_s5k4h7yxmipiraw_HDR_Capture.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/audio.r_submix.mt6789.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/audio.r_submix.mt6789.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/vendor.mediatek.hardware.gnss.batching-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.mediatek.hardware.gnss.batching-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/sensors.dynamic_sensor_hal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/sensors.dynamic_sensor_hal.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/audio.primary.mt6789.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/audio.primary.mt6789.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/mtkflp.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/mtkflp.default.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/vendor.mediatek.hardware.camera.ccap@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.mediatek.hardware.camera.ccap@1.0-impl.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/audio.r_submix.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/audio.r_submix.default.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/android.hardware.renderscript@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.renderscript@1.0-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/mtkgeofence.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/mtkgeofence.default.so \
@@ -1190,8 +944,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/kmsetkey.beanpod.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/kmsetkey.beanpod.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/android.hardware.bluetooth.audio@2.1-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.bluetooth.audio@2.1-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/local_time.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/local_time.default.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/android.hardware.graphics.allocator-V2-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.graphics.allocator-V2-mediatek.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/vendor.mediatek.hardware.pq_aidl-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.mediatek.hardware.pq_aidl-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/vendor.mediatek.hardware.audio-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.mediatek.hardware.audio-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/vendor.mediatek.hardware.gnss-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.mediatek.hardware.gnss-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/audio.primary.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/audio.primary.default.so \
@@ -1199,7 +951,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/audio_policy.stub.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/audio_policy.stub.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/vendor.mediatek.hardware.camera.postproc_aidl@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.mediatek.hardware.camera.postproc_aidl@1.0-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/audio.bluetooth.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/audio.bluetooth.default.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/mapper.mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/mapper.mediatek.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/vendor.mediatek.hardware.mtkpower-aidl-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.mediatek.hardware.mtkpower-aidl-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/vendor.mediatek.hardware.camera.bgservice_aidl@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.mediatek.hardware.camera.bgservice_aidl@1.0-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/android.hardware.bluetooth.audio@2.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.bluetooth.audio@2.0-impl.so \
@@ -1207,18 +958,15 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/audio.primary.mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/audio.primary.mediatek.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/vendor.mediatek.hardware.nvram-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.mediatek.hardware.nvram-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/android.hardware.sensors@2.X-subhal-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.sensors@2.X-subhal-mediatek.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/vendor.mediatek.hardware.camera.isphal_aidl@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.mediatek.hardware.camera.isphal_aidl@1.0-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/id_attestation.beanpod.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/id_attestation.beanpod.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.1-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.1-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/gps.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/gps.default.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/android.hardware.soundtrigger3-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.soundtrigger3-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/android.hardware.gnss-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.gnss-impl-mediatek.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/sensors.mt6789.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/sensors.mt6789.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/android.hardware.audio.effect.aidl-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.audio.effect.aidl-impl-mediatek.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/vendor.mediatek.hardware.camera.atms_aidl@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.mediatek.hardware.camera.atms_aidl@1.0-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/hwcomposer.mtk_common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/hwcomposer.mtk_common.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/power.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/power.default.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/vulkan.mali.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vulkan.mali.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/gralloc.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/gralloc.default.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/audio.usb.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/audio.usb.default.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so \
@@ -1230,7 +978,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/mt6789/mapper.mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/mt6789/mapper.mediatek.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/mt6789/vendor.mediatek.hardware.camera.isphal_aidl@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/mt6789/vendor.mediatek.hardware.camera.isphal_aidl@1.0-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/hw/mt6789/vulkan.mali.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/mt6789/vulkan.mali.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib64/mtkcam/libmtkcam_streaminfo_plugin-p1stt.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mtkcam/libmtkcam_streaminfo_plugin-p1stt.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib64/mtkcam/mt6789/libmtkcam_streaminfo_plugin-p1stt.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mtkcam/mt6789/libmtkcam_streaminfo_plugin-p1stt.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libcodec2_vpp_rs_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_vpp_rs_plugin.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaudio_param_parser-vnd.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudio_param_parser-vnd.so \
@@ -1239,29 +986,21 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaudiotoolkit_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiotoolkit_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libcodec2_mtk_vdec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_mtk_vdec.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libcrypto.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcrypto.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/arm.graphics-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/arm.graphics-V5-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.graphics.common@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.common@1.1.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libpq_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpq_sec.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libladder.so:$(TARGET_COPY_OUT_VENDOR)/lib/libladder.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libwpa_client.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwpa_client.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libeffectsconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib/libeffectsconfig.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtksysutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtksysutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libpower_timer.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpower_timer.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/lib3a.awb.core.so:$(TARGET_COPY_OUT_VENDOR)/lib/lib3a.awb.core.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libbluetooth_audio_session_aidl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbluetooth_audio_session_aidl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libsysutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsysutils.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkcam_sysutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkcam_sysutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_HDR_Preview_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_HDR_Preview_zoom2.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/lib3a.log.so:$(TARGET_COPY_OUT_VENDOR)/lib/lib3a.log.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_Scene_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_Scene_Preview.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/sc820cs_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/sc820cs_mipi_raw_tuning.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libprocessgroup.so:$(TARGET_COPY_OUT_VENDOR)/lib/libprocessgroup.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libswtcc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libswtcc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmnetlink_v104.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmnetlink_v104.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libgralloctypes_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgralloctypes_mtk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libasn1c_mapi.so:$(TARGET_COPY_OUT_VENDOR)/lib/libasn1c_mapi.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.power@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.power@1.0.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/s5k4h7yx2st_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/s5k4h7yx2st_mipi_raw_tuning.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_Video_1080_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_Video_1080_zoom1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbinder.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820csmipiraw_Factory.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820csmipiraw_Factory.so \
@@ -1269,7 +1008,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvow_ap_test_dd.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvow_ap_test_dd.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.audio.core-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.core-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libcarrierconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcarrierconfig.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_P1_YUV.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_P1_YUV.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libhevce_sb.ca7.android.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhevce_sb.ca7.android.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libcvsd_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcvsd_mtk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libc++.so:$(TARGET_COPY_OUT_VENDOR)/lib/libc++.so \
@@ -1287,9 +1025,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libcodec2_vpp_fa_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_vpp_fa_plugin.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libblisrc32_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libblisrc32_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtknetutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtknetutils.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yx2stmipiraw_HDR_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yx2stmipiraw_HDR_Capture.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820csmipiraw_HDR_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820csmipiraw_HDR_Capture.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/s5k4h7yx_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/s5k4h7yx_mipi_raw_tuning.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_HDR_Capture_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_HDR_Capture_zoom2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_Scene_Capture_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_Scene_Capture_zoom1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.pq_aidl-V7-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.pq_aidl-V7-ndk.so \
@@ -1306,16 +1041,11 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvcodec_oal.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvcodec_oal.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_Factory.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_Factory.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.sensors-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.sensors-V3-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820csmipiraw_HDR_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820csmipiraw_HDR_Preview.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkcam_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkcam_metadata.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmedia_helper.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmedia_helper.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libasn1c_mdmi.so:$(TARGET_COPY_OUT_VENDOR)/lib/libasn1c_mdmi.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmemunreachable.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmemunreachable.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820csmipiraw_P1_YUV.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820csmipiraw_P1_YUV.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libcap.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcap.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libtextclassifier_hash.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtextclassifier_hash.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libmmlpqImpl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmlpqImpl.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkcam_ulog.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkcam_ulog.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.nvram-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.nvram-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/lib_iir.so:$(TARGET_COPY_OUT_VENDOR)/lib/lib_iir.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libsimmelock.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsimmelock.so \
@@ -1325,16 +1055,12 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvow_ap_test_hh.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvow_ap_test_hh.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_Video_1080_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_Video_1080_zoom1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.media.soundtrigger.types-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.media.soundtrigger.types-V3-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/arm.mali.platform-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/arm.mali.platform-V2-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.graphics.allocator@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.allocator@2.0.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/s5k4h7yx2st_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/s5k4h7yx2st_mipi_raw_IdxMgr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.radio@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.radio@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.audio.effect-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.effect-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkperf_client_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkperf_client_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.sensors@2.0-ScopedWakelock.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.sensors@2.0-ScopedWakelock.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/lib3a.ae.so:$(TARGET_COPY_OUT_VENDOR)/lib/lib3a.ae.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libhardware.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhardware.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtk_drvb.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtk_drvb.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaudiocomponentenginec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiocomponentenginec.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libblas.so:$(TARGET_COPY_OUT_VENDOR)/lib/libblas.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libpqsharememory.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpqsharememory.so \
@@ -1351,10 +1077,8 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/liblzma.so:$(TARGET_COPY_OUT_VENDOR)/lib/liblzma.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libpower.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpower.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libbluetooth_audio_session.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbluetooth_audio_session.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libneuron_adapter_mgvi.so:$(TARGET_COPY_OUT_VENDOR)/lib/libneuron_adapter_mgvi.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.framework.mtksf_ext-V7-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.framework.mtksf_ext-V7-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libhardware_legacy.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhardware_legacy.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/lib3a.ae.core.so:$(TARGET_COPY_OUT_VENDOR)/lib/lib3a.ae.core.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvp8enc_sa.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvp8enc_sa.ca7.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaudiopolicyconfigxml_mtk_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiopolicyconfigxml_mtk_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libdrm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdrm.so \
@@ -1370,24 +1094,19 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yx2stmipiraw_3rd_party_1080.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yx2stmipiraw_3rd_party_1080.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libgralloctypes.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgralloctypes.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/AVCSecureVdecCA.so:$(TARGET_COPY_OUT_VENDOR)/lib/AVCSecureVdecCA.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/sc820cs2st_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/sc820cs2st_mipi_raw_IdxMgr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libpng.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpng.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libcameracustom.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcameracustom.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaudiocompensationfilterc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiocompensationfilterc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.netdagent@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.netdagent@1.0.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libaal_cust_func.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaal_cust_func.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libnvram_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvram_sec.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libcodec2_vpp_qt_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_vpp_qt_plugin.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libccci_util.so:$(TARGET_COPY_OUT_VENDOR)/lib/libccci_util.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libgpud.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgpud.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.mdmonitor@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.mdmonitor@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libutils.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820csmipiraw_Scene_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820csmipiraw_Scene_Capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_3rd_party_720.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_3rd_party_720.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libion_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libion_mtk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libminijail.so:$(TARGET_COPY_OUT_VENDOR)/lib/libminijail.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/liboemcrypto.so:$(TARGET_COPY_OUT_VENDOR)/lib/liboemcrypto.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_Scene_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_Scene_Capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.bluetooth.audio-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.bluetooth.audio-V4-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.composer_ext-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.composer_ext-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libhidlmemory.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhidlmemory.so \
@@ -1401,7 +1120,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yx2stmipiraw_3rd_party_full.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yx2stmipiraw_3rd_party_full.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820csmipiraw_3rd_party.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820csmipiraw_3rd_party.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaudioprimarydevicehalifclient.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudioprimarydevicehalifclient.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_HDR_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_HDR_Capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.audio@6.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.audio@6.1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_Factory.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_Factory.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libnbaio_mono.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnbaio_mono.so \
@@ -1409,16 +1127,12 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libgpu_aux.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgpu_aux.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.neuropilot.agent@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.neuropilot.agent@1.1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libnpagent.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnpagent.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libcam.hal3a.log.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcam.hal3a.log.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_P1_YUV.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_P1_YUV.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkcam_debugutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkcam_debugutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvow_ap_test_trip_hh.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvow_ap_test_trip_hh.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvp8dec_sa.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvp8dec_sa.ca7.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.apmonitor-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.apmonitor-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.audio.core.sounddose-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.core.sounddose-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libsimlock.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsimlock.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_Video_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_Video_Capture.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libpqconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpqconfig.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/HEVCSecureVdecCA.so:$(TARGET_COPY_OUT_VENDOR)/lib/HEVCSecureVdecCA.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaudiofmtconv.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiofmtconv.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvow_ap_test_vaca_ha.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvow_ap_test_vaca_ha.so \
@@ -1434,7 +1148,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.rcs@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.rcs@2.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.graphics.mapper@3.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.mapper@3.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820csmipiraw_Video_obj.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820csmipiraw_Video_obj.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_Scene_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_Scene_Capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmvpu_wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmvpu_wrapper.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkgpuserv.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkgpuserv.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820csmipiraw_Video_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820csmipiraw_Video_Capture.so \
@@ -1442,42 +1155,34 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkhardware_legacy.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkhardware_legacy.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvow_ap_test_vaca_dd.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvow_ap_test_vaca_dd.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_HDR_Preview_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_HDR_Preview_zoom1.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yx2stmipiraw_Scene_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yx2stmipiraw_Scene_Preview.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvow_ap_test_trip_nn.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvow_ap_test_trip_nn.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libpkm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpkm.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaurisysdemo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaurisysdemo.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/sc820cs_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/sc820cs_mipi_raw_IdxMgr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.gpuserv-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.gpuserv-V2-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libvpudv3a_vcodec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvpudv3a_vcodec.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yx2stmipiraw_3rd_party_720.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yx2stmipiraw_3rd_party_720.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.renderscript@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.renderscript@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_HDR_Capture_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_HDR_Capture_zoom1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libtflite_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtflite_mtk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.audio.common@5.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.common@5.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libAVCSecureVencCA.so:$(TARGET_COPY_OUT_VENDOR)/lib/libAVCSecureVencCA.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_HDR_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_HDR_Preview.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkrillog.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkrillog.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_Scene_Preview_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_Scene_Preview_zoom2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libclang_rt.ubsan_standalone-arm-android.so:$(TARGET_COPY_OUT_VENDOR)/lib/libclang_rt.ubsan_standalone-arm-android.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yx2stmipiraw_Scene_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yx2stmipiraw_Scene_Capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libformatter.so:$(TARGET_COPY_OUT_VENDOR)/lib/libformatter.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaudioaidlcommon.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudioaidlcommon.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaudiodcrflt_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiodcrflt_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/liburee_meta_drmkeyinstall.so:$(TARGET_COPY_OUT_VENDOR)/lib/liburee_meta_drmkeyinstall.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libOpenCL.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOpenCL.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820csmipiraw_ITS.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820csmipiraw_ITS.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtk_mali_user.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtk_mali_user.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libril.so:$(TARGET_COPY_OUT_VENDOR)/lib/libril.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libMtkSpeechEnh.so:$(TARGET_COPY_OUT_VENDOR)/lib/libMtkSpeechEnh.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.audio.core-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.core-impl-mediatek.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libpowerhal.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpowerhal.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvow_ap_test_vaca_nn.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvow_ap_test_vaca_nn.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libpqparamparser.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpqparamparser.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libpcap.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpcap.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaudioloudc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudioloudc.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libspeexresampler.so:$(TARGET_COPY_OUT_VENDOR)/lib/libspeexresampler.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkspparser_swb.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkspparser_swb.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yx2stmipiraw_HDR_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yx2stmipiraw_HDR_Preview.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.graphics.allocator@4.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.allocator@4.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libconnfem.so:$(TARGET_COPY_OUT_VENDOR)/lib/libconnfem.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libgralloc_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgralloc_metadata.so \
@@ -1500,17 +1205,12 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libsensorndkbridge.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsensorndkbridge.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.audio.effect-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.effect-V2-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.bluetooth.audio@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.bluetooth.audio@2.1.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/sc820cs2st_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/sc820cs2st_mipi_raw_tuning.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_HDR_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_HDR_Preview.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaedv.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaedv.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.sensors@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.sensors@2.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libged.so:$(TARGET_COPY_OUT_VENDOR)/lib/libged.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libarm_egl_properties_sysprop.so:$(TARGET_COPY_OUT_VENDOR)/lib/libarm_egl_properties_sysprop.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_Video_1080.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_Video_1080.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libexpat.so:$(TARGET_COPY_OUT_VENDOR)/lib/libexpat.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.graphics.mapper@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.mapper@2.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_Scene_Preview_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_Scene_Preview_zoom1.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820csmipiraw_Scene_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820csmipiraw_Scene_Preview.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libxml2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libxml2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libcmdl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcmdl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libicd_decoder.so:$(TARGET_COPY_OUT_VENDOR)/lib/libicd_decoder.so \
@@ -1531,42 +1231,35 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.graphics.bufferqueue@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.bufferqueue@2.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libflatbuffers-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libflatbuffers-cpp.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.audio-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.audio-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libmmagent.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmagent.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_Video_Capture_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_Video_Capture_zoom1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libstagefright_foundation.so:$(TARGET_COPY_OUT_VENDOR)/lib/libstagefright_foundation.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.neuropilot.agent@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.neuropilot.agent@1.2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libRSCpuRef.so:$(TARGET_COPY_OUT_VENDOR)/lib/libRSCpuRef.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvpu5.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvpu5.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkcam_tuning_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkcam_tuning_utils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.common.fmq-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.common.fmq-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.mtkpower-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.mtkpower-V2-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.media.audio.common.types-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.media.audio.common.types-V4-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.graphics.mapper@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.mapper@2.1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.audio@6.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio@6.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libdecrypt.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdecrypt.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libdpframework.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdpframework.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yx2stmipiraw_Video_obj.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yx2stmipiraw_Video_obj.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libhidparser.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhidparser.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_Scene_Capture_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_Scene_Capture_zoom2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libcodec2_soft_common.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_soft_common.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libapu_mdw_batch.so:$(TARGET_COPY_OUT_VENDOR)/lib/libapu_mdw_batch.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libtranslator_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtranslator_utils.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yx2stmipiraw_Video_1080.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yx2stmipiraw_Video_1080.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libminiui.so:$(TARGET_COPY_OUT_VENDOR)/lib/libminiui.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.media.c2-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.media.c2-V1-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libgpudataproducer.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgpudataproducer.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libfile_op.so:$(TARGET_COPY_OUT_VENDOR)/lib/libfile_op.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.mtkpower_applist-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.mtkpower_applist-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libbluetoothem_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbluetoothem_mtk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libdmabufheap.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdmabufheap.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libcodec2_mtk_c2store.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_mtk_c2store.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvow_ap_test_nn.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvow_ap_test_nn.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libpq_cust_base.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpq_cust_base.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.system.suspend-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.system.suspend-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yx2stmipiraw_3rd_party.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yx2stmipiraw_3rd_party.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaal_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaal_sec.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_Scene_Preview_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_Scene_Preview_zoom1.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libscltm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libscltm.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_Scene_Capture_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_Scene_Capture_zoom1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/librilutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/librilutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libfmq.so:$(TARGET_COPY_OUT_VENDOR)/lib/libfmq.so \
@@ -1588,16 +1281,13 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.graphics.mapper@4.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.mapper@4.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libtinycompress.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtinycompress.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmnl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmnl.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820csmipiraw_Video_1080.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820csmipiraw_Video_1080.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.audio.common@6.0-util.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.common@6.0-util.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libarm_gralloc_properties_sysprop.so:$(TARGET_COPY_OUT_VENDOR)/lib/libarm_gralloc_properties_sysprop.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libpqframework.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpqframework.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvow_ap_test_vaca_aa.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvow_ap_test_vaca_aa.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaudiocomponentengine_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiocomponentengine_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.graphics.common@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.common@1.2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.netdagent-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.netdagent-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libasn1c_core.so:$(TARGET_COPY_OUT_VENDOR)/lib/libasn1c_core.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/s5k4h7yx_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/s5k4h7yx_mipi_raw_IdxMgr.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_Scene_Capture_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_Scene_Capture_zoom2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libfgauge_gm30.so:$(TARGET_COPY_OUT_VENDOR)/lib/libfgauge_gm30.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libMtkSpeechEnh_swb.so:$(TARGET_COPY_OUT_VENDOR)/lib/libMtkSpeechEnh_swb.so \
@@ -1615,8 +1305,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libperfctl_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libperfctl_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libneuron_graph_delegate.mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libneuron_graph_delegate.mtk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/server_configurable_flags.so:$(TARGET_COPY_OUT_VENDOR)/lib/server_configurable_flags.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libaiselector.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaiselector.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_Scene_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_Scene_Preview.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.mtkpower@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.mtkpower@1.1.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvow_ap_test_trip_aa.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvow_ap_test_trip_aa.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libh264dec_sd.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib/libh264dec_sd.ca7.so \
@@ -1639,30 +1327,21 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libbluetooth_mtk_pure.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbluetooth_mtk_pure.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmediautils_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmediautils_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libpixelflinger.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpixelflinger.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libvcodecdrv_v3a.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvcodecdrv_v3a.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libcomposer_ext.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcomposer_ext.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libalsautils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libalsautils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.neuropilot.agent-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.neuropilot.agent-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libbluetooth_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbluetooth_mtk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libbt-vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbt-vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_3rd_party.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_3rd_party.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libhdrvideo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhdrvideo.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libcameracustom.lens.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcameracustom.lens.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.audio.common-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.common-V4-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.audio.common-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.common-V3-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libmml.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmml.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libh264dec_se.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib/libh264dec_se.ca7.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libreference-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib/libreference-ril.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvow_comp_test.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvow_comp_test.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkshifter_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkshifter_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.graphics.allocator-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.allocator-V2-ndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkcam_modulehelper.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkcam_modulehelper.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libvcodec_utility_v3a.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvcodec_utility_v3a.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libcodec2_vndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_vndk.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_Video_1080.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_Video_1080.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libarm_mali_config_sysprops.so:$(TARGET_COPY_OUT_VENDOR)/lib/libarm_mali_config_sysprops.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libavservices_minijail.so:$(TARGET_COPY_OUT_VENDOR)/lib/libavservices_minijail.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libDR.so:$(TARGET_COPY_OUT_VENDOR)/lib/libDR.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.mmlpq-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.mmlpq-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libimgsensorca.so:$(TARGET_COPY_OUT_VENDOR)/lib/libimgsensorca.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.mmagent-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.mmagent-V1-ndk.so \
@@ -1670,20 +1349,17 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libaudioutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudioutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libispcameraca.so:$(TARGET_COPY_OUT_VENDOR)/lib/libispcameraca.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkspparser.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkspparser.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkcam_stdutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkcam_stdutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.mtkpower-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.mtkpower-V3-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libspeech_enh_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib/libspeech_enh_lib.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/vendor.mediatek.hardware.mmlpq-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.mmlpq-V4-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libcodec2_vpp_roi_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_vpp_roi_plugin.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libhidltransport.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhidltransport.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libpqxmlparser.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpqxmlparser.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yx2stmipiraw_P1_YUV.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yx2stmipiraw_P1_YUV.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yx2stmipiraw_Factory.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yx2stmipiraw_Factory.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libvow_ap_test_ha.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvow_ap_test_ha.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libmtkcutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkcutils.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libRS_internal.so:$(TARGET_COPY_OUT_VENDOR)/lib/libRS_internal.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yx2stmipiraw_Video_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yx2stmipiraw_Video_Capture.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libcamalgo.platform2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcamalgo.platform2.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libbessound_hd_mtk_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbessound_hd_mtk_vendor.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libutilscallstack.so:$(TARGET_COPY_OUT_VENDOR)/lib/libutilscallstack.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_sc820cs2stmipiraw_HDR_Preview_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_sc820cs2stmipiraw_HDR_Preview_zoom1.so \
@@ -1696,7 +1372,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hidl.memory.token@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hidl.memory.token@1.0.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libhwbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhwbinder.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_3rd_party_1080.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_3rd_party_1080.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/libCamera_s5k4h7yxmipiraw_HDR_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5k4h7yxmipiraw_HDR_Capture.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.frameworks.sensorservice-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.frameworks.sensorservice-V1-ndk.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/android.hardware.bluetooth.audio-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.bluetooth.audio-impl-mediatek.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/soundfx/libbundlewrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libbundlewrapper.so \
@@ -1737,7 +1412,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/mediacas/libclearkeycasplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediacas/libclearkeycasplugin.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/mediadrm/libmockdrmcryptoplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediadrm/libmockdrmcryptoplugin.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/mediadrm/libdrmclearkeyplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediadrm/libdrmclearkeyplugin.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/egl/libGLES_mali.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libGLES_mali.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/egl/libMEOW_qt.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libMEOW_qt.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/egl/libGLES_meow.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libGLES_meow.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/egl/egl.cfg:$(TARGET_COPY_OUT_VENDOR)/lib/egl/egl.cfg \
@@ -1825,13 +1499,10 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/kmsetkey.beanpod.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/kmsetkey.beanpod.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/android.hardware.bluetooth.audio@2.1-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.bluetooth.audio@2.1-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/local_time.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/local_time.default.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/android.hardware.graphics.allocator-V2-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.graphics.allocator-V2-mediatek.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/vendor.mediatek.hardware.pq_aidl-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vendor.mediatek.hardware.pq_aidl-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/vendor.mediatek.hardware.audio-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vendor.mediatek.hardware.audio-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/audio.primary.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/audio.primary.default.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/audio_policy.stub.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/audio_policy.stub.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/audio.bluetooth.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/audio.bluetooth.default.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/mapper.mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/mapper.mediatek.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/vendor.mediatek.hardware.mtkpower-aidl-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vendor.mediatek.hardware.mtkpower-aidl-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/android.hardware.bluetooth.audio@2.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.bluetooth.audio@2.0-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/audio.r_submix.mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/audio.r_submix.mediatek.so \
@@ -1842,7 +1513,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/gps.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/gps.default.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/android.hardware.soundtrigger3-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.soundtrigger3-impl.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/power.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/power.default.so \
-    vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/vulkan.mali.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vulkan.mali.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/gralloc.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/gralloc.default.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/audio.usb.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/audio.usb.default.so \
     vendor/lenovo/tb351fu/proprietary/vendor/lib/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so \
@@ -1893,7 +1563,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/ecc_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list.xml \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/virtual-spn-conf-by-efgid1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efgid1.xml \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/boringssl_self_test.zygote64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/boringssl_self_test.zygote64.rc \
-    vendor/lenovo/tb351fu/proprietary/vendor/etc/boringssl_self_test.no_zygote.rc:$(TARGET_COPY_OUT_VENDOR)/etc/boringssl_self_test.no_zygote.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/media_profiles_V1_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_V1_0.xml \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/r_submix_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/r_submix_audio_policy_configuration.xml \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/ecc_list_OP01.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP01.xml \
@@ -1925,7 +1594,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/pq_flag.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pq_flag.xml \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init.insmod.mt6789.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/init.insmod.mt6789.cfg \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init.insmod.mt8781.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/init.insmod.mt8781.cfg \
-    vendor/lenovo/tb351fu/proprietary/vendor/etc/boringssl_self_test.zygote32.rc:$(TARGET_COPY_OUT_VENDOR)/etc/boringssl_self_test.zygote32.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/ecc_list_preference.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_preference.xml \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/MNL_Config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/MNL_Config.xml \
@@ -1942,7 +1610,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/mtk_pkm_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_pkm_service.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/init.frs.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.frs.rc \
-    vendor/lenovo/tb351fu/proprietary/vendor/etc/init/otg_enable.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/otg_enable.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/netdagent.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/netdagent.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/android.hardware.usb-aidl-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.usb-aidl-service.mediatek.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/vendor.mediatek.hardware.nvram-sevice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nvram-sevice.rc \
@@ -1961,7 +1628,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/dms-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dms-service.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/android.hardware.bluetooth-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth-service-mediatek.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/android.hardware.sensors-service-multihal.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.sensors-service-multihal.rc \
-    vendor/lenovo/tb351fu/proprietary/vendor/etc/init/fuelgauged_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fuelgauged_init.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mtkpower@1.0-service.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/eara-io-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/eara-io-service.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/vendor.lenovo.hardware.misc-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.lenovo.hardware.misc-service.rc \
@@ -2012,7 +1678,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/mtkpower_applist-mtk-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtkpower_applist-mtk-default.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/android.hardware.boot-service.mtk.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.boot-service.mtk.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/init.touch.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.touch.rc \
-    vendor/lenovo/tb351fu/proprietary/vendor/etc/init/fuelgauged_nvram_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fuelgauged_nvram_init.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/android.hardware.security.keymint-service.beanpod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.beanpod.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/android.hardware.audio.service-aidl.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service-aidl.mediatek.rc \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/init/chipinfo_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/chipinfo_init.rc \
@@ -2291,278 +1956,79 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.prebuilt.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.prebuilt.xml \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/permissions/android.hardware.wifi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.xml \
     vendor/lenovo/tb351fu/proprietary/vendor/etc/permissions/android.hardware.touchscreen.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.touchscreen.xml \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/chroot:$(TARGET_COPY_OUT_VENDOR)/bin/chroot \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/gpiodetect:$(TARGET_COPY_OUT_VENDOR)/bin/gpiodetect \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/stp_dump3:$(TARGET_COPY_OUT_VENDOR)/bin/stp_dump3 \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/dumpsys:$(TARGET_COPY_OUT_VENDOR)/bin/dumpsys \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/free:$(TARGET_COPY_OUT_VENDOR)/bin/free \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/touch_boost:$(TARGET_COPY_OUT_VENDOR)/bin/touch_boost \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/restorecon:$(TARGET_COPY_OUT_VENDOR)/bin/restorecon \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/printenv:$(TARGET_COPY_OUT_VENDOR)/bin/printenv \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/top:$(TARGET_COPY_OUT_VENDOR)/bin/top \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/truncate:$(TARGET_COPY_OUT_VENDOR)/bin/truncate \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/mkfifo:$(TARGET_COPY_OUT_VENDOR)/bin/mkfifo \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/init.pstore_blk.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.pstore_blk.sh \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/sha256sum:$(TARGET_COPY_OUT_VENDOR)/bin/sha256sum \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/mv:$(TARGET_COPY_OUT_VENDOR)/bin/mv \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/find:$(TARGET_COPY_OUT_VENDOR)/bin/find \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/nproc:$(TARGET_COPY_OUT_VENDOR)/bin/nproc \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/smartpa_nvtest:$(TARGET_COPY_OUT_VENDOR)/bin/smartpa_nvtest \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/logwrapper:$(TARGET_COPY_OUT_VENDOR)/bin/logwrapper \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/uclampset:$(TARGET_COPY_OUT_VENDOR)/bin/uclampset \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/sha384sum:$(TARGET_COPY_OUT_VENDOR)/bin/sha384sum \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/nc:$(TARGET_COPY_OUT_VENDOR)/bin/nc \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/toybox_vendor:$(TARGET_COPY_OUT_VENDOR)/bin/toybox_vendor \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/runcon:$(TARGET_COPY_OUT_VENDOR)/bin/runcon \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/setenforce:$(TARGET_COPY_OUT_VENDOR)/bin/setenforce \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/rmmod:$(TARGET_COPY_OUT_VENDOR)/bin/rmmod \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/nl:$(TARGET_COPY_OUT_VENDOR)/bin/nl \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/test:$(TARGET_COPY_OUT_VENDOR)/bin/test \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/iconv:$(TARGET_COPY_OUT_VENDOR)/bin/iconv \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/wlan_assistant:$(TARGET_COPY_OUT_VENDOR)/bin/wlan_assistant \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/cksum:$(TARGET_COPY_OUT_VENDOR)/bin/cksum \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/meta_tst:$(TARGET_COPY_OUT_VENDOR)/bin/meta_tst \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/bp_kmsetkey_ca:$(TARGET_COPY_OUT_VENDOR)/bin/bp_kmsetkey_ca \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/false:$(TARGET_COPY_OUT_VENDOR)/bin/false \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/i2cdetect:$(TARGET_COPY_OUT_VENDOR)/bin/i2cdetect \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/true:$(TARGET_COPY_OUT_VENDOR)/bin/true \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/mt6660_calibration:$(TARGET_COPY_OUT_VENDOR)/bin/mt6660_calibration \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/netstat:$(TARGET_COPY_OUT_VENDOR)/bin/netstat \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/getfattr:$(TARGET_COPY_OUT_VENDOR)/bin/getfattr \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/i2ctransfer:$(TARGET_COPY_OUT_VENDOR)/bin/i2ctransfer \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/fuelgauged:$(TARGET_COPY_OUT_VENDOR)/bin/fuelgauged \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/fmt:$(TARGET_COPY_OUT_VENDOR)/bin/fmt \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/time:$(TARGET_COPY_OUT_VENDOR)/bin/time \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/audiocmdservice_atci:$(TARGET_COPY_OUT_VENDOR)/bin/audiocmdservice_atci \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/dd:$(TARGET_COPY_OUT_VENDOR)/bin/dd \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/gunzip:$(TARGET_COPY_OUT_VENDOR)/bin/gunzip \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/vendor_mke2fs:$(TARGET_COPY_OUT_VENDOR)/bin/vendor_mke2fs \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/sha512sum:$(TARGET_COPY_OUT_VENDOR)/bin/sha512sum \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/i2cget:$(TARGET_COPY_OUT_VENDOR)/bin/i2cget \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/swapon:$(TARGET_COPY_OUT_VENDOR)/bin/swapon \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/rcs_volte_stack:$(TARGET_COPY_OUT_VENDOR)/bin/rcs_volte_stack \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/gzip:$(TARGET_COPY_OUT_VENDOR)/bin/gzip \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/mountpoint:$(TARGET_COPY_OUT_VENDOR)/bin/mountpoint \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/sh:$(TARGET_COPY_OUT_VENDOR)/bin/sh \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/xxd:$(TARGET_COPY_OUT_VENDOR)/bin/xxd \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/rt5512_calibration:$(TARGET_COPY_OUT_VENDOR)/bin/rt5512_calibration \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/diff:$(TARGET_COPY_OUT_VENDOR)/bin/diff \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/sleep:$(TARGET_COPY_OUT_VENDOR)/bin/sleep \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/sort:$(TARGET_COPY_OUT_VENDOR)/bin/sort \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/boringssl_self_test64:$(TARGET_COPY_OUT_VENDOR)/bin/boringssl_self_test64 \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/tty:$(TARGET_COPY_OUT_VENDOR)/bin/tty \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/mknod:$(TARGET_COPY_OUT_VENDOR)/bin/mknod \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/stty:$(TARGET_COPY_OUT_VENDOR)/bin/stty \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hs20-osu-client:$(TARGET_COPY_OUT_VENDOR)/bin/hs20-osu-client \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/umount:$(TARGET_COPY_OUT_VENDOR)/bin/umount \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/mtk_storageproxyd:$(TARGET_COPY_OUT_VENDOR)/bin/mtk_storageproxyd \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/blockdev:$(TARGET_COPY_OUT_VENDOR)/bin/blockdev \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/lspci:$(TARGET_COPY_OUT_VENDOR)/bin/lspci \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/echo:$(TARGET_COPY_OUT_VENDOR)/bin/echo \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/awk:$(TARGET_COPY_OUT_VENDOR)/bin/awk \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/kill:$(TARGET_COPY_OUT_VENDOR)/bin/kill \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/cmp:$(TARGET_COPY_OUT_VENDOR)/bin/cmp \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/thermal_intf:$(TARGET_COPY_OUT_VENDOR)/bin/thermal_intf \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/ccci_rpcd:$(TARGET_COPY_OUT_VENDOR)/bin/ccci_rpcd \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/dmc_core:$(TARGET_COPY_OUT_VENDOR)/bin/dmc_core \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/pgrep:$(TARGET_COPY_OUT_VENDOR)/bin/pgrep \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/env:$(TARGET_COPY_OUT_VENDOR)/bin/env \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/eara_io_service:$(TARGET_COPY_OUT_VENDOR)/bin/eara_io_service \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/whoami:$(TARGET_COPY_OUT_VENDOR)/bin/whoami \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/gpioget:$(TARGET_COPY_OUT_VENDOR)/bin/gpioget \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/dirname:$(TARGET_COPY_OUT_VENDOR)/bin/dirname \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/netdc:$(TARGET_COPY_OUT_VENDOR)/bin/netdc \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/tr:$(TARGET_COPY_OUT_VENDOR)/bin/tr \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/unshare:$(TARGET_COPY_OUT_VENDOR)/bin/unshare \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/memeater:$(TARGET_COPY_OUT_VENDOR)/bin/memeater \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/tar:$(TARGET_COPY_OUT_VENDOR)/bin/tar \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/wc:$(TARGET_COPY_OUT_VENDOR)/bin/wc \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/logname:$(TARGET_COPY_OUT_VENDOR)/bin/logname \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/pkill:$(TARGET_COPY_OUT_VENDOR)/bin/pkill \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/insmod:$(TARGET_COPY_OUT_VENDOR)/bin/insmod \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/getopt:$(TARGET_COPY_OUT_VENDOR)/bin/getopt \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/thermal_core:$(TARGET_COPY_OUT_VENDOR)/bin/thermal_core \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/od:$(TARGET_COPY_OUT_VENDOR)/bin/od \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/pmap:$(TARGET_COPY_OUT_VENDOR)/bin/pmap \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/gpiofind:$(TARGET_COPY_OUT_VENDOR)/bin/gpiofind \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/bp_id_attestation:$(TARGET_COPY_OUT_VENDOR)/bin/bp_id_attestation \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/getevent:$(TARGET_COPY_OUT_VENDOR)/bin/getevent \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/chrt:$(TARGET_COPY_OUT_VENDOR)/bin/chrt \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/log:$(TARGET_COPY_OUT_VENDOR)/bin/log \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/uuencode:$(TARGET_COPY_OUT_VENDOR)/bin/uuencode \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/id:$(TARGET_COPY_OUT_VENDOR)/bin/id \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/sha224sum:$(TARGET_COPY_OUT_VENDOR)/bin/sha224sum \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/logger:$(TARGET_COPY_OUT_VENDOR)/bin/logger \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/ated:$(TARGET_COPY_OUT_VENDOR)/bin/ated \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/dcxosetcap:$(TARGET_COPY_OUT_VENDOR)/bin/dcxosetcap \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/mtk_pkm_service:$(TARGET_COPY_OUT_VENDOR)/bin/mtk_pkm_service \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/file:$(TARGET_COPY_OUT_VENDOR)/bin/file \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/stat:$(TARGET_COPY_OUT_VENDOR)/bin/stat \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/comm:$(TARGET_COPY_OUT_VENDOR)/bin/comm \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/sed:$(TARGET_COPY_OUT_VENDOR)/bin/sed \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/wmt_loader:$(TARGET_COPY_OUT_VENDOR)/bin/wmt_loader \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/expr:$(TARGET_COPY_OUT_VENDOR)/bin/expr \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/blkdiscard:$(TARGET_COPY_OUT_VENDOR)/bin/blkdiscard \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/lsusb:$(TARGET_COPY_OUT_VENDOR)/bin/lsusb \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/AgentTest:$(TARGET_COPY_OUT_VENDOR)/bin/AgentTest \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/load_policy:$(TARGET_COPY_OUT_VENDOR)/bin/load_policy \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/init.insmod.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.insmod.sh \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/head:$(TARGET_COPY_OUT_VENDOR)/bin/head \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/lsof:$(TARGET_COPY_OUT_VENDOR)/bin/lsof \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/fallocate:$(TARGET_COPY_OUT_VENDOR)/bin/fallocate \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/mount:$(TARGET_COPY_OUT_VENDOR)/bin/mount \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/setprop:$(TARGET_COPY_OUT_VENDOR)/bin/setprop \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/nice:$(TARGET_COPY_OUT_VENDOR)/bin/nice \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/md5sum:$(TARGET_COPY_OUT_VENDOR)/bin/md5sum \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/mtk_lbs_service:$(TARGET_COPY_OUT_VENDOR)/bin/mtk_lbs_service \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/ccci_mdinit:$(TARGET_COPY_OUT_VENDOR)/bin/ccci_mdinit \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/trusty-ut-ctrl:$(TARGET_COPY_OUT_VENDOR)/bin/trusty-ut-ctrl \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/wifitest:$(TARGET_COPY_OUT_VENDOR)/bin/wifitest \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/dmabuf_dump:$(TARGET_COPY_OUT_VENDOR)/bin/dmabuf_dump \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/conninfra_loader:$(TARGET_COPY_OUT_VENDOR)/bin/conninfra_loader \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/date:$(TARGET_COPY_OUT_VENDOR)/bin/date \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/ln:$(TARGET_COPY_OUT_VENDOR)/bin/ln \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/aw_cali:$(TARGET_COPY_OUT_VENDOR)/bin/aw_cali \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/cat:$(TARGET_COPY_OUT_VENDOR)/bin/cat \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/modprobe:$(TARGET_COPY_OUT_VENDOR)/bin/modprobe \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/wpa_cli:$(TARGET_COPY_OUT_VENDOR)/bin/wpa_cli \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/realpath:$(TARGET_COPY_OUT_VENDOR)/bin/realpath \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/setsid:$(TARGET_COPY_OUT_VENDOR)/bin/setsid \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/teei_daemon:$(TARGET_COPY_OUT_VENDOR)/bin/teei_daemon \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/fuelgauged_nvram:$(TARGET_COPY_OUT_VENDOR)/bin/fuelgauged_nvram \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/grep:$(TARGET_COPY_OUT_VENDOR)/bin/grep \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/stop:$(TARGET_COPY_OUT_VENDOR)/bin/stop \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/uuidgen:$(TARGET_COPY_OUT_VENDOR)/bin/uuidgen \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/uptime:$(TARGET_COPY_OUT_VENDOR)/bin/uptime \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/sync:$(TARGET_COPY_OUT_VENDOR)/bin/sync \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/bip_ap:$(TARGET_COPY_OUT_VENDOR)/bin/bip_ap \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/jpegtool:$(TARGET_COPY_OUT_VENDOR)/bin/jpegtool \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hostapd_cli:$(TARGET_COPY_OUT_VENDOR)/bin/hostapd_cli \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/hostname:$(TARGET_COPY_OUT_VENDOR)/bin/hostname \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/printf:$(TARGET_COPY_OUT_VENDOR)/bin/printf \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/mkswap:$(TARGET_COPY_OUT_VENDOR)/bin/mkswap \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/chgrp:$(TARGET_COPY_OUT_VENDOR)/bin/chgrp \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/fsync:$(TARGET_COPY_OUT_VENDOR)/bin/fsync \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/cut:$(TARGET_COPY_OUT_VENDOR)/bin/cut \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/rm:$(TARGET_COPY_OUT_VENDOR)/bin/rm \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/chown:$(TARGET_COPY_OUT_VENDOR)/bin/chown \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/boringssl_self_test32:$(TARGET_COPY_OUT_VENDOR)/bin/boringssl_self_test32 \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/patch:$(TARGET_COPY_OUT_VENDOR)/bin/patch \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/touch:$(TARGET_COPY_OUT_VENDOR)/bin/touch \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/split:$(TARGET_COPY_OUT_VENDOR)/bin/split \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/clear:$(TARGET_COPY_OUT_VENDOR)/bin/clear \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/losetup:$(TARGET_COPY_OUT_VENDOR)/bin/losetup \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/devmem:$(TARGET_COPY_OUT_VENDOR)/bin/devmem \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/rmdir:$(TARGET_COPY_OUT_VENDOR)/bin/rmdir \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/wmt_launcher:$(TARGET_COPY_OUT_VENDOR)/bin/wmt_launcher \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/vmstat:$(TARGET_COPY_OUT_VENDOR)/bin/vmstat \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/mkdir:$(TARGET_COPY_OUT_VENDOR)/bin/mkdir \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/more:$(TARGET_COPY_OUT_VENDOR)/bin/more \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/basename:$(TARGET_COPY_OUT_VENDOR)/bin/basename \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/strings:$(TARGET_COPY_OUT_VENDOR)/bin/strings \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/which:$(TARGET_COPY_OUT_VENDOR)/bin/which \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/rkp_factory_extraction_tool:$(TARGET_COPY_OUT_VENDOR)/bin/rkp_factory_extraction_tool \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/zcat:$(TARGET_COPY_OUT_VENDOR)/bin/zcat \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/gpioinfo:$(TARGET_COPY_OUT_VENDOR)/bin/gpioinfo \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/vndservicemanager:$(TARGET_COPY_OUT_VENDOR)/bin/vndservicemanager \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/unix2dos:$(TARGET_COPY_OUT_VENDOR)/bin/unix2dos \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/dynamicdata:$(TARGET_COPY_OUT_VENDOR)/bin/dynamicdata \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/xargs:$(TARGET_COPY_OUT_VENDOR)/bin/xargs \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/factory:$(TARGET_COPY_OUT_VENDOR)/bin/factory \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/brctl:$(TARGET_COPY_OUT_VENDOR)/bin/brctl \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/getenforce:$(TARGET_COPY_OUT_VENDOR)/bin/getenforce \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/frs:$(TARGET_COPY_OUT_VENDOR)/bin/frs \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/lsattr:$(TARGET_COPY_OUT_VENDOR)/bin/lsattr \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/microcom:$(TARGET_COPY_OUT_VENDOR)/bin/microcom \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/nvram_daemon:$(TARGET_COPY_OUT_VENDOR)/bin/nvram_daemon \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/toolbox:$(TARGET_COPY_OUT_VENDOR)/bin/toolbox \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/chipinfo:$(TARGET_COPY_OUT_VENDOR)/bin/chipinfo \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/renice:$(TARGET_COPY_OUT_VENDOR)/bin/renice \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/readlink:$(TARGET_COPY_OUT_VENDOR)/bin/readlink \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/start:$(TARGET_COPY_OUT_VENDOR)/bin/start \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/expand:$(TARGET_COPY_OUT_VENDOR)/bin/expand \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/mktemp:$(TARGET_COPY_OUT_VENDOR)/bin/mktemp \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/tn_vendor_performance.sh:$(TARGET_COPY_OUT_VENDOR)/bin/tn_vendor_performance.sh \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/uniq:$(TARGET_COPY_OUT_VENDOR)/bin/uniq \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/cal:$(TARGET_COPY_OUT_VENDOR)/bin/cal \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/taskset:$(TARGET_COPY_OUT_VENDOR)/bin/taskset \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/killall:$(TARGET_COPY_OUT_VENDOR)/bin/killall \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/v3avpud-64b:$(TARGET_COPY_OUT_VENDOR)/bin/v3avpud-64b \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/pwd:$(TARGET_COPY_OUT_VENDOR)/bin/pwd \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/install:$(TARGET_COPY_OUT_VENDOR)/bin/install \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/nohup:$(TARGET_COPY_OUT_VENDOR)/bin/nohup \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/pidof:$(TARGET_COPY_OUT_VENDOR)/bin/pidof \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/flock:$(TARGET_COPY_OUT_VENDOR)/bin/flock \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/base64:$(TARGET_COPY_OUT_VENDOR)/bin/base64 \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/uname:$(TARGET_COPY_OUT_VENDOR)/bin/uname \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/readelf:$(TARGET_COPY_OUT_VENDOR)/bin/readelf \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/iorenice:$(TARGET_COPY_OUT_VENDOR)/bin/iorenice \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/setfattr:$(TARGET_COPY_OUT_VENDOR)/bin/setfattr \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/mnld:$(TARGET_COPY_OUT_VENDOR)/bin/mnld \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/ionice:$(TARGET_COPY_OUT_VENDOR)/bin/ionice \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/vi:$(TARGET_COPY_OUT_VENDOR)/bin/vi \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/gpioset:$(TARGET_COPY_OUT_VENDOR)/bin/gpioset \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/paste:$(TARGET_COPY_OUT_VENDOR)/bin/paste \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/dmesg:$(TARGET_COPY_OUT_VENDOR)/bin/dmesg \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/i2cset:$(TARGET_COPY_OUT_VENDOR)/bin/i2cset \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/autobt:$(TARGET_COPY_OUT_VENDOR)/bin/autobt \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/sysctl:$(TARGET_COPY_OUT_VENDOR)/bin/sysctl \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/getprop:$(TARGET_COPY_OUT_VENDOR)/bin/getprop \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/yes:$(TARGET_COPY_OUT_VENDOR)/bin/yes \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/inotifyd:$(TARGET_COPY_OUT_VENDOR)/bin/inotifyd \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/ulimit:$(TARGET_COPY_OUT_VENDOR)/bin/ulimit \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/hwclock:$(TARGET_COPY_OUT_VENDOR)/bin/hwclock \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/gps_dump:$(TARGET_COPY_OUT_VENDOR)/bin/gps_dump \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/lsmod:$(TARGET_COPY_OUT_VENDOR)/bin/lsmod \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/volte_clientapi_ua:$(TARGET_COPY_OUT_VENDOR)/bin/volte_clientapi_ua \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/timeout:$(TARGET_COPY_OUT_VENDOR)/bin/timeout \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/muxreport:$(TARGET_COPY_OUT_VENDOR)/bin/muxreport \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/v3avpud-64b.mt6789:$(TARGET_COPY_OUT_VENDOR)/bin/v3avpud-64b.mt6789 \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/acpi:$(TARGET_COPY_OUT_VENDOR)/bin/acpi \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/read_cc:$(TARGET_COPY_OUT_VENDOR)/bin/read_cc \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/netdagent:$(TARGET_COPY_OUT_VENDOR)/bin/netdagent \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/chattr:$(TARGET_COPY_OUT_VENDOR)/bin/chattr \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/getconf:$(TARGET_COPY_OUT_VENDOR)/bin/getconf \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/vndservice:$(TARGET_COPY_OUT_VENDOR)/bin/vndservice \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/gsm0710muxd:$(TARGET_COPY_OUT_VENDOR)/bin/gsm0710muxd \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/tac:$(TARGET_COPY_OUT_VENDOR)/bin/tac \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/nsenter:$(TARGET_COPY_OUT_VENDOR)/bin/nsenter \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/dos2unix:$(TARGET_COPY_OUT_VENDOR)/bin/dos2unix \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/netcat:$(TARGET_COPY_OUT_VENDOR)/bin/netcat \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/mtk_plpath_utils_ota:$(TARGET_COPY_OUT_VENDOR)/bin/mtk_plpath_utils_ota \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/fpsgo:$(TARGET_COPY_OUT_VENDOR)/bin/fpsgo \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/ps:$(TARGET_COPY_OUT_VENDOR)/bin/ps \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/wifi_dump:$(TARGET_COPY_OUT_VENDOR)/bin/wifi_dump \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/ifconfig:$(TARGET_COPY_OUT_VENDOR)/bin/ifconfig \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/du:$(TARGET_COPY_OUT_VENDOR)/bin/du \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/uudecode:$(TARGET_COPY_OUT_VENDOR)/bin/uudecode \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/fgrep:$(TARGET_COPY_OUT_VENDOR)/bin/fgrep \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/frs_intf:$(TARGET_COPY_OUT_VENDOR)/bin/frs_intf \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/rtcwake:$(TARGET_COPY_OUT_VENDOR)/bin/rtcwake \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/sha1sum:$(TARGET_COPY_OUT_VENDOR)/bin/sha1sum \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/cp:$(TARGET_COPY_OUT_VENDOR)/bin/cp \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/unlink:$(TARGET_COPY_OUT_VENDOR)/bin/unlink \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/userdata_setup:$(TARGET_COPY_OUT_VENDOR)/bin/userdata_setup \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/volte_rcs_ua:$(TARGET_COPY_OUT_VENDOR)/bin/volte_rcs_ua \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/uart_launcher:$(TARGET_COPY_OUT_VENDOR)/bin/uart_launcher \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/tee:$(TARGET_COPY_OUT_VENDOR)/bin/tee \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/swapoff:$(TARGET_COPY_OUT_VENDOR)/bin/swapoff \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/egrep:$(TARGET_COPY_OUT_VENDOR)/bin/egrep \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/df:$(TARGET_COPY_OUT_VENDOR)/bin/df \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/cpio:$(TARGET_COPY_OUT_VENDOR)/bin/cpio \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/watch:$(TARGET_COPY_OUT_VENDOR)/bin/watch \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/modinfo:$(TARGET_COPY_OUT_VENDOR)/bin/modinfo \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/chcon:$(TARGET_COPY_OUT_VENDOR)/bin/chcon \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/chmod:$(TARGET_COPY_OUT_VENDOR)/bin/chmod \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/ls:$(TARGET_COPY_OUT_VENDOR)/bin/ls \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/atcid:$(TARGET_COPY_OUT_VENDOR)/bin/atcid \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/tail:$(TARGET_COPY_OUT_VENDOR)/bin/tail \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/i2cdump:$(TARGET_COPY_OUT_VENDOR)/bin/i2cdump \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/sendevent:$(TARGET_COPY_OUT_VENDOR)/bin/sendevent \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/usleep:$(TARGET_COPY_OUT_VENDOR)/bin/usleep \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/groups:$(TARGET_COPY_OUT_VENDOR)/bin/groups \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/bt_dump:$(TARGET_COPY_OUT_VENDOR)/bin/bt_dump \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/seq:$(TARGET_COPY_OUT_VENDOR)/bin/seq \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/mt6789/jpegtool:$(TARGET_COPY_OUT_VENDOR)/bin/mt6789/jpegtool \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/mt6789/v3avpud-64b.mt6789:$(TARGET_COPY_OUT_VENDOR)/bin/mt6789/v3avpud-64b.mt6789 \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/android.hardware.contexthub-service.tinysys:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.contexthub-service.tinysys \
@@ -2575,15 +2041,12 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/android.hardware.graphics.composer@3.3-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.graphics.composer@3.3-service \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/vendor.dolby.dms.service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.dolby.dms.service \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/vendor.mediatek.hardware.pq_aidl-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.mediatek.hardware.pq_aidl-service \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/android.hardware.graphics.allocator-V2-service-mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.graphics.allocator-V2-service-mediatek \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/vendor.lenovo.hardware.keyboard-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.lenovo.hardware.keyboard-service \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/vendor.mediatek.hardware.mtkpower-service.mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.mediatek.hardware.mtkpower-service.mediatek \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/vendor.mediatek.hardware.nvram-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.mediatek.hardware.nvram-service \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/android.hardware.graphics.allocator-V2-service-mediatek.mt6789:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.graphics.allocator-V2-service-mediatek.mt6789 \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/vendor.dolby.media.c2-default-service-dax:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.dolby.media.c2-default-service-dax \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/vendor.mediatek.hardware.mms-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.mediatek.hardware.mms-service \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/vendor.mediatek.hardware.gpuserv-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.mediatek.hardware.gpuserv-service \
-    vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/camerahalserver:$(TARGET_COPY_OUT_VENDOR)/bin/hw/camerahalserver \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/mtkfusionrild:$(TARGET_COPY_OUT_VENDOR)/bin/hw/mtkfusionrild \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/android.hardware.audio.service-aidl.mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.audio.service-aidl.mediatek \
     vendor/lenovo/tb351fu/proprietary/vendor/bin/hw/android.hardware.neuralnetworks-shim-service-mtk:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.neuralnetworks-shim-service-mtk \
